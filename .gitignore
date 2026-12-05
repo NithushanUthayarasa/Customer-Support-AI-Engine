@@ -3,6 +3,7 @@ raw/
 data/raw/
 data/sampled/
 data/processed/
+data/splits/
 *.csv
 *.xlsx
 *.xls

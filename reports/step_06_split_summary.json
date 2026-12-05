@@ -1,0 +1,125 @@
+{
+  "seed": 42,
+  "tasks": {
+    "category": {
+      "total_rows": 2424,
+      "train_rows": 1698,
+      "validation_rows": 364,
+      "test_rows": 362,
+      "total_groups": 2411,
+      "train_groups": 1687,
+      "validation_groups": 362,
+      "test_groups": 362,
+      "class_counts": {
+        "overall": {
+          "Billing": 1599,
+          "Technical": 825
+        },
+        "train": {
+          "Billing": 1120,
+          "Technical": 578
+        },
+        "validation": {
+          "Billing": 240,
+          "Technical": 124
+        },
+        "test": {
+          "Billing": 239,
+          "Technical": 123
+        }
+      },
+      "leakage_checks": {
+        "group_overlap_train_val": 0,
+        "group_overlap_train_test": 0,
+        "group_overlap_val_test": 0,
+        "ticket_id_overlap_train_val": 0,
+        "ticket_id_overlap_train_test": 0,
+        "ticket_id_overlap_val_test": 0
+      }
+    },
+    "sentiment": {
+      "total_rows": 1310,
+      "train_rows": 916,
+      "validation_rows": 198,
+      "test_rows": 196,
+      "total_groups": 1305,
+      "train_groups": 913,
+      "validation_groups": 196,
+      "test_groups": 196,
+      "class_counts": {
+        "overall": {
+          "Negative": 527,
+          "Positive": 509,
+          "Neutral": 274
+        },
+        "train": {
+          "Negative": 369,
+          "Positive": 358,
+          "Neutral": 189
+        },
+        "validation": {
+          "Negative": 80,
+          "Positive": 76,
+          "Neutral": 42
+        },
+        "test": {
+          "Negative": 78,
+          "Positive": 75,
+          "Neutral": 43
+        }
+      },
+      "leakage_checks": {
+        "group_overlap_train_val": 0,
+        "group_overlap_train_test": 0,
+        "group_overlap_val_test": 0,
+        "ticket_id_overlap_train_val": 0,
+        "ticket_id_overlap_train_test": 0,
+        "ticket_id_overlap_val_test": 0
+      }
+    },
+    "priority": {
+      "total_rows": 3957,
+      "train_rows": 2767,
+      "validation_rows": 595,
+      "test_rows": 595,
+      "total_groups": 3951,
+      "train_groups": 2765,
+      "validation_groups": 593,
+      "test_groups": 593,
+      "class_counts": {
+        "overall": {
+          "Medium": 1025,
+          "High": 990,
+          "Low": 971,
+          "Critical": 971
+        },
+        "train": {
+          "Medium": 713,
+          "High": 689,
+          "Low": 683,
+          "Critical": 682
+        },
+        "validation": {
+          "Medium": 157,
+          "Critical": 148,
+          "High": 148,
+          "Low": 142
+        },
+        "test": {
+          "Medium": 155,
+          "High": 153,
+          "Low": 146,
+          "Critical": 141
+        }
+      },
+      "leakage_checks": {
+        "group_overlap_train_val": 0,
+        "group_overlap_train_test": 0,
+        "group_overlap_val_test": 0,
+        "ticket_id_overlap_train_val": 0,
+        "ticket_id_overlap_train_test": 0,
+        "ticket_id_overlap_val_test": 0
+      }
+    }
+  }
+}
