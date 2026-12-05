@@ -1,0 +1,204 @@
+{
+  "random_state": 42,
+  "test_set_used": false,
+  "library_versions": {
+    "pandas": "3.0.0",
+    "numpy": "2.4.2",
+    "scikit_learn": "1.8.0",
+    "joblib": "1.5.3"
+  },
+  "tfidf_params": {
+    "lowercase": true,
+    "ngram_range": [
+      1,
+      2
+    ],
+    "min_df": 2,
+    "sublinear_tf": true
+  },
+  "tasks": {
+    "category": {
+      "target_col": "Ticket_Category",
+      "train_rows": 1698,
+      "validation_rows": 364,
+      "selected_model": "logistic_regression",
+      "limitation": "Trained only on approved Billing vs. Technical subset (NEEDS_REVIEW excluded).",
+      "models": {
+        "logistic_regression": {
+          "accuracy": 0.5027,
+          "precision_macro": 0.4878,
+          "recall_macro": 0.4865,
+          "f1_macro": 0.4807,
+          "per_class": {
+            "Billing": {
+              "precision": 0.6482412060301508,
+              "recall": 0.5375,
+              "f1-score": 0.5876993166287016,
+              "support": 240.0
+            },
+            "Technical": {
+              "precision": 0.32727272727272727,
+              "recall": 0.43548387096774194,
+              "f1-score": 0.3737024221453287,
+              "support": 124.0
+            }
+          }
+        },
+        "linear_svm": {
+          "accuracy": 0.4808,
+          "precision_macro": 0.4376,
+          "recall_macro": 0.4347,
+          "f1_macro": 0.4356,
+          "per_class": {
+            "Billing": {
+              "precision": 0.6123348017621145,
+              "recall": 0.5791666666666667,
+              "f1-score": 0.5952890792291221,
+              "support": 240.0
+            },
+            "Technical": {
+              "precision": 0.26277372262773724,
+              "recall": 0.2903225806451613,
+              "f1-score": 0.27586206896551724,
+              "support": 124.0
+            }
+          }
+        }
+      }
+    },
+    "sentiment": {
+      "target_col": "Sentiment",
+      "train_rows": 916,
+      "validation_rows": 198,
+      "selected_model": "logistic_regression",
+      "limitation": "Labels are post-resolution CSAT proxies, not human-annotated linguistic sentiment.",
+      "models": {
+        "logistic_regression": {
+          "accuracy": 0.3636,
+          "precision_macro": 0.3546,
+          "recall_macro": 0.3591,
+          "f1_macro": 0.3557,
+          "per_class": {
+            "Negative": {
+              "precision": 0.3918918918918919,
+              "recall": 0.3625,
+              "f1-score": 0.37662337662337664,
+              "support": 80.0
+            },
+            "Neutral": {
+              "precision": 0.27450980392156865,
+              "recall": 0.3333333333333333,
+              "f1-score": 0.3010752688172043,
+              "support": 42.0
+            },
+            "Positive": {
+              "precision": 0.3972602739726027,
+              "recall": 0.3815789473684211,
+              "f1-score": 0.38926174496644295,
+              "support": 76.0
+            }
+          }
+        },
+        "linear_svm": {
+          "accuracy": 0.3485,
+          "precision_macro": 0.3343,
+          "recall_macro": 0.3362,
+          "f1_macro": 0.3342,
+          "per_class": {
+            "Negative": {
+              "precision": 0.35714285714285715,
+              "recall": 0.3125,
+              "f1-score": 0.3333333333333333,
+              "support": 80.0
+            },
+            "Neutral": {
+              "precision": 0.2619047619047619,
+              "recall": 0.2619047619047619,
+              "f1-score": 0.2619047619047619,
+              "support": 42.0
+            },
+            "Positive": {
+              "precision": 0.38372093023255816,
+              "recall": 0.4342105263157895,
+              "f1-score": 0.4074074074074074,
+              "support": 76.0
+            }
+          }
+        }
+      }
+    },
+    "priority": {
+      "target_col": "Ticket_Priority",
+      "train_rows": 2767,
+      "validation_rows": 595,
+      "selected_model": "linear_svm",
+      "limitation": "Original dataset priority labels (conflicting text-group records excluded in Step 5).",
+      "models": {
+        "logistic_regression": {
+          "accuracy": 0.2487,
+          "precision_macro": 0.248,
+          "recall_macro": 0.2491,
+          "f1_macro": 0.2484,
+          "per_class": {
+            "Low": {
+              "precision": 0.2792207792207792,
+              "recall": 0.3028169014084507,
+              "f1-score": 0.2905405405405405,
+              "support": 142.0
+            },
+            "Medium": {
+              "precision": 0.26973684210526316,
+              "recall": 0.2611464968152866,
+              "f1-score": 0.26537216828478966,
+              "support": 157.0
+            },
+            "High": {
+              "precision": 0.21621621621621623,
+              "recall": 0.21621621621621623,
+              "f1-score": 0.21621621621621623,
+              "support": 148.0
+            },
+            "Critical": {
+              "precision": 0.22695035460992907,
+              "recall": 0.21621621621621623,
+              "f1-score": 0.22145328719723184,
+              "support": 148.0
+            }
+          }
+        },
+        "linear_svm": {
+          "accuracy": 0.2555,
+          "precision_macro": 0.2555,
+          "recall_macro": 0.2556,
+          "f1_macro": 0.2555,
+          "per_class": {
+            "Low": {
+              "precision": 0.2585034013605442,
+              "recall": 0.2676056338028169,
+              "f1-score": 0.2629757785467128,
+              "support": 142.0
+            },
+            "Medium": {
+              "precision": 0.2702702702702703,
+              "recall": 0.25477707006369427,
+              "f1-score": 0.26229508196721313,
+              "support": 157.0
+            },
+            "High": {
+              "precision": 0.24666666666666667,
+              "recall": 0.25,
+              "f1-score": 0.2483221476510067,
+              "support": 148.0
+            },
+            "Critical": {
+              "precision": 0.24666666666666667,
+              "recall": 0.25,
+              "f1-score": 0.2483221476510067,
+              "support": 148.0
+            }
+          }
+        }
+      }
+    }
+  }
+}
