@@ -1,0 +1,127 @@
+{
+  "random_state": 42,
+  "test_set_used": false,
+  "selection_metric": "validation_macro_f1",
+  "tasks": {
+    "category": {
+      "baseline_model": "logistic_regression",
+      "baseline_val_macro_f1": 0.4807,
+      "best_candidate": {
+        "task": "category",
+        "feature_set": "C_word_char_tfidf",
+        "model_type": "logistic_regression",
+        "C": 0.5,
+        "class_weight": "balanced",
+        "accuracy": 0.5192,
+        "precision_macro": 0.5026,
+        "recall_macro": 0.5029,
+        "f1_macro": 0.4967,
+        "precision_weighted": 0.5533,
+        "recall_weighted": 0.5192,
+        "f1_weighted": 0.5306
+      },
+      "improvement_macro_f1": 0.016,
+      "final_model_path": "D:\\AIML Engineering Internship Nithushan\\models\\final_category_model.joblib",
+      "per_class_validation": {
+        "Billing": {
+          "precision": 0.6616915422885572,
+          "recall": 0.5541666666666667,
+          "f1-score": 0.6031746031746031,
+          "support": 240.0
+        },
+        "Technical": {
+          "precision": 0.34355828220858897,
+          "recall": 0.45161290322580644,
+          "f1-score": 0.3902439024390244,
+          "support": 124.0
+        }
+      }
+    },
+    "sentiment": {
+      "baseline_model": "logistic_regression",
+      "baseline_val_macro_f1": 0.3557,
+      "best_candidate": {
+        "task": "sentiment",
+        "feature_set": "C_word_char_tfidf",
+        "model_type": "linear_svm",
+        "C": 2.0,
+        "class_weight": "balanced",
+        "accuracy": 0.3889,
+        "precision_macro": 0.3731,
+        "recall_macro": 0.3744,
+        "f1_macro": 0.3718,
+        "precision_weighted": 0.3861,
+        "recall_weighted": 0.3889,
+        "f1_weighted": 0.3852
+      },
+      "improvement_macro_f1": 0.0161,
+      "final_model_path": "D:\\AIML Engineering Internship Nithushan\\models\\final_sentiment_model.joblib",
+      "per_class_validation": {
+        "Negative": {
+          "precision": 0.39705882352941174,
+          "recall": 0.3375,
+          "f1-score": 0.36486486486486486,
+          "support": 80.0
+        },
+        "Neutral": {
+          "precision": 0.3,
+          "recall": 0.2857142857142857,
+          "f1-score": 0.2926829268292683,
+          "support": 42.0
+        },
+        "Positive": {
+          "precision": 0.4222222222222222,
+          "recall": 0.5,
+          "f1-score": 0.4578313253012048,
+          "support": 76.0
+        }
+      }
+    },
+    "priority": {
+      "baseline_model": "linear_svm",
+      "baseline_val_macro_f1": 0.2555,
+      "best_candidate": {
+        "task": "priority",
+        "feature_set": "D_subj_desc_weighted",
+        "model_type": "logistic_regression",
+        "C": 5.0,
+        "class_weight": "None",
+        "accuracy": 0.2739,
+        "precision_macro": 0.2726,
+        "recall_macro": 0.2726,
+        "f1_macro": 0.2722,
+        "precision_weighted": 0.2733,
+        "recall_weighted": 0.2739,
+        "f1_weighted": 0.2732
+      },
+      "improvement_macro_f1": 0.0167,
+      "final_model_path": "D:\\AIML Engineering Internship Nithushan\\models\\final_priority_model.joblib",
+      "per_class_validation": {
+        "Low": {
+          "precision": 0.24615384615384617,
+          "recall": 0.22535211267605634,
+          "f1-score": 0.23529411764705882,
+          "support": 142.0
+        },
+        "Medium": {
+          "precision": 0.2988505747126437,
+          "recall": 0.33121019108280253,
+          "f1-score": 0.31419939577039274,
+          "support": 157.0
+        },
+        "High": {
+          "precision": 0.24836601307189543,
+          "recall": 0.25675675675675674,
+          "f1-score": 0.25249169435215946,
+          "support": 148.0
+        },
+        "Critical": {
+          "precision": 0.2971014492753623,
+          "recall": 0.27702702702702703,
+          "f1-score": 0.2867132867132867,
+          "support": 148.0
+        }
+      }
+    }
+  }
+}
